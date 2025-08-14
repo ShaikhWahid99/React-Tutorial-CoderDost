@@ -1,0 +1,27 @@
+.EventsAss {
+  border: 2px solid yellowgreen;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 5px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.form {
+  height: 100px;
+  background-color: pink;
+  color: black;
+}
+.form input {
+  width: 50%;
+}
+
+#bt {
+  padding: 3px;
+  border-radius: 0;
+}
+
+#img-btn-ip {
+  height: 40%;
+  width: 40%;
+}
