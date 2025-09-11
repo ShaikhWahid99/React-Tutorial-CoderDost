@@ -3,7 +3,7 @@ import Video from "./components/video";
 import videoDB from "./data";
 import ListAss from "./components/ListAss";
 import PlayButton from "./components/PlayButton";
-import EventsAss from "./components/EventsASs";
+import EventsAss from "./components/EventsAss";
 import Counter from "./components/Counter";
 import { useState } from "react";
 import StateAss from "./components/StateAss";
