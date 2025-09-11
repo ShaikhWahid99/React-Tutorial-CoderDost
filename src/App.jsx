@@ -1,27 +1,25 @@
 import "./App.css";
-import Video from "./components/video";
 import videoDB from "./data";
 import ListAss from "./components/ListAss";
-import PlayButton from "./components/PlayButton";
 import EventsAss from "./components/EventsASs";
 import Counter from "./components/Counter";
 import { useState } from "react";
 import StateAss from "./components/StateAss";
-
+import AddVideos from "./components/AddVideos";
+import VideoList from "./components/VideoList";
+import Dropdown from "./components/Dropdown";
+import Filtered from "./components/Filtered";
 function App() {
   console.log("App rendered");
+
   const [videos, setVideos] = useState(videoDB);
 
-  // let channelName = "CoderDost";
-  let msg = "Playinggg";
-  let levels = [];
-
-  function handleClick(e) {
-    console.log(e);
-    window.print();
+  function addVideo(video) {
+    setVideos([...videos, { ...video, id: videos.length + 1 }]);
   }
 
   return (
+<<<<<<< Updated upstream
     <div
       className="App"
       onClick={() => {
@@ -94,6 +92,13 @@ function App() {
       </div>
 
       <Counter></Counter>
+=======
+    <div className="App">
+      <Filtered></Filtered>
+      <Dropdown></Dropdown>
+      <AddVideos addVideo={addVideo}></AddVideos>
+      <VideoList videos={videos}></VideoList>
+>>>>>>> Stashed changes
     </div>
   );
 }

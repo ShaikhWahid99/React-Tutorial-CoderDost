@@ -1,6 +1,5 @@
 import "./video.css";
 function Video({
-  levels,
   title,
   id,
   channel = "CoderDosttt",
@@ -13,10 +12,9 @@ function Video({
 
   return (
     <>
-      <div onClick={() => levels.push("Video")} className="container">
+      <div className="container">
         <div className="pic">
           <img
-            onClick={() => levels.push("Image")}
             src={`https://picsum.photos/id/${id}/160/90`}
             alt="Katherine Johnson"
           />
